@@ -1,0 +1,15 @@
+# Secrets — never commit your real key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output
+test_cases.md
+*.feature
+
+# OS
+.DS_Store

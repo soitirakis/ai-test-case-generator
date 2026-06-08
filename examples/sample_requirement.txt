@@ -1,0 +1,9 @@
+As a registered user, I want to reset my password by requesting a reset link sent to my
+email address, so that I can regain access to my account if I forget my password.
+
+Acceptance criteria:
+- The user enters their email on the "Forgot password" page.
+- If the email exists, a reset link is sent and valid for 30 minutes.
+- The same confirmation message is shown whether or not the email exists (no account enumeration).
+- The reset link can only be used once.
+- The new password must be at least 8 characters and differ from the previous password.
